@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Anupriya Metal Industries</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation Menu -->
+
+<button id="menuToggle" class="menu-toggle"
+        aria-label="Open menu" aria-expanded="false">
+    ☰
+</button>
+
+<div id="navigationOverlay" class="navigation-overlay"></div>
+
+<nav id="sideNavigation" class="side-navigation" inert>
+
+    <button id="menuClose" class="menu-close"
+            aria-label="Close menu">×</button>
+
+    <div class="navigation-brand">
+        <h2>ANUPRIYA</h2>
+        <p>METAL INDUSTRIES</p>
+    </div>
+
+    <a href="#home">Home</a>
+
+    <a href="#" id="allProductsLink">All Products</a>
+
+    <a href="#about">About Us</a>
+
+    <a href="#contact">Contact Us</a>
+
+    <div class="navigation-bottom">
+        Quality • Trust • Excellence
+    </div>
+
+</nav>
+
+    <header class="company-header">
+
+        <h1>ANUPRIYA METAL INDUSTRIES</h1>
+
+        <div class="company-details">
+            <span>GST: 06BWBPS8005D1ZR</span>
+            <span class="separator">|</span>
+            <span>
+                Phone No. -
+                <a href="tel:+918968439049">8968439049</a>
+            </span>
+        </div>
+        <p class="company-address">
+    📍 B No. 490, Tejli Road, Yamunanagar,
+    Jagadhri - 135001, Haryana, India
+        </p>
+
+        <p class="tagline">
+            Crafted with Precision, Built to Last —
+            Bringing Quality to Every Kitchen.
+        </p>
+
+    </header>
+    <!-- Homepage Search Bar -->
+
+<div class="home-search-section">
+
+    <form id="homeSearchForm" class="home-search-box">
+
+        <input type="search"
+               id="homeProductSearch"
+               placeholder="Search products..."
+               aria-label="Search products"
+               required>
+
+        <button type="submit" aria-label="Search">
+            🔍
+        </button>
+
+    </form>
+
+</div>
+    <section class="products-section">
+
+    <h2>OUR MOST SELLING PRODUCTS</h2>
+
+    <div class="heading-line"></div>
+
+    <div class="product-container">
+
+        <div class="product-card">
+            <img src="images/Copper.jpeg" alt="Copper Bottle">
+            <h3>Copper Bottle</h3>
+            <ul class="product-features">
+                <li>1 Litre</li>
+                <li>250gms Weight</li>
+                <li>purity 99.99</li>
+            </ul>
+            <button>Enquire Now</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Kadhai.jpeg" alt="Mathaar Tasla Kadhai">
+            <h3>Mathaar Tasla Kadhai</h3>
+            <ul class="product-features">
+                <li>Silver</li>
+                <li>10 Gauge Thickness</li>
+            </ul>
+            <button>Enquire Now</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/balti.jpeg" alt="SS Balti">
+            <h3>SS Balti</h3>
+            <ul class="product-features">
+                <li>Plain and Silver Touch</li>
+                <li>Size 1 to 5no.</li>
+            </ul>
+            <button>Enquire Now</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/glass.jpeg" alt="Stainless Steel Glass">
+            <h3>Stainless Steel Glass</h3>
+            <ul class="product-features">
+                <li>100 Gms mirror</li>
+            </ul>
+            <button>Enquire Now</button>
+        </div>
+
+    </div>
+
+</section>
+<section class="collection-section">
+
+    <h2>OUR COLLECTION</h2>
+    <div class="heading-line"></div>
+
+    <div class="collection-layout">
+
+        <!-- LEFT SIDE: PRODUCT SLIDER -->
+
+        <div class="collection-slider">
+
+            <img id="slider-image"
+                 src="images/dinner set.jpeg"
+                 alt="Dinner Set">
+
+            <div class="slider-caption">
+                <h3 id="slider-name">Dinner Set</h3>
+            </div>
+
+            <button class="slider-prev" onclick="changeSlide(-1)">❮</button>
+
+            <button class="slider-next" onclick="changeSlide(1)">❯</button>
+
+        </div>
+
+        <!-- RIGHT SIDE: PRODUCT TABLE -->
+
+        <div class="collection-table">
+
+            <div class="collection-item">
+                <img src="images/dinner set.jpeg" alt="dinner set">
+                <h3>Dinner Set</h3>
+            </div>
+
+            <div class="collection-item">
+                <img src="images/lota.jpeg" alt="Lota">
+                <h3>Stainless Steel Heavy Lotta</h3>
+            </div>
+
+            <div class="collection-item">
+                <img src="images/praat.jpeg" alt="Laser Parat">
+                <h3>Stainless Steel Laser Parat</h3>
+            </div>
+
+            <div class="collection-item">
+                <img src="images/milkcontainer.jpeg" alt="Milkcontainer">
+                <h3>Stainless Steel Milk Conatiner</h3>
+            </div>
+
+            <div class="collection-item">
+                <img src="images/babybottle.jpeg" alt="babybottle">
+                <h3>Stainless Steel Baby Milk Bottle</h3>
+            </div>
+            
+            <div class="collection-item">
+                <img src="images/lid.jpeg" alt="Aluminium top">
+                <h3>Aluminium Top</h3>
+            </div>
+
+           
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="about-section" id="about">
+
+    <h2>ABOUT US</h2>
+
+    <div class="heading-line"></div>
+
+    <div class="about-content">
+
+        <p>
+            The 100 percent recycling ability, low maintenance,
+            easy-to-use, durability and easy-to-clean attributes
+            of stainless steel utensils is undeniable. This is why
+            stainless steel utensils have been a major part of
+            Indian kitchen since time immemorial.
+        </p>
+
+        <p>
+            Understanding this business to be one of the most
+            prospering one, <strong>Anupriya Metal Industries</strong>
+            was founded. Grabbing this golden opportunity, we have
+            earned our reputation as a trader and supplier of a wide
+            variety of stainless steel utensils under one roof.
+            Stainless Steel Kadai, Stainless Steel Lota, Stainless
+            Steel Jug, Stainless Steel Bowl and Stainless Steel
+            Water Jug are to name a few.
+        </p>
+
+        <p>
+            The modern manufacturing process of our vendors aids
+            them with timely order completion without compromising
+            on product quality. It benefits us consequently as we
+            are able to deliver all the orders of stainless steel
+            utensils within the committed time period.
+        </p>
+
+    </div>
+
+</section>
+<footer class="business-footer" id="contact">
+
+    <div class="footer-container">
+
+        <!-- Company Details -->
+
+        <div class="footer-company">
+
+            <h2>ANUPRIYA METAL INDUSTRIES</h2>
+
+            <h3>Anupriya Metal (Director)</h3>
+
+            <p>
+                Mobile:
+                <a href="tel:+918968439049">08968439049</a>
+            </p>
+
+            <p class="footer-address">
+                B No. 490, Tejli Road,<br>
+                Yamunanagar, Jagadhri - 135001,<br>
+                Haryana, India
+            </p>
+
+            <p>GST: 06BWBPS8005D1ZR</p>
+
+            <div class="footer-buttons">
+
+                <a href="https://wa.me/918968439049"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="whatsapp-btn">
+                    WhatsApp Us
+                </a>
+
+                <a href="tel:+918968439049"
+                   class="call-btn">
+                    Call Now
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Business Enquiry -->
+
+        <div class="footer-enquiry">
+
+            <h3>Let's Do Business</h3>
+
+            <p>
+                Looking for quality utensils and bulk orders?
+                Connect with us for product enquiries,
+                quotations and business opportunities.
+            </p>
+
+            <a href="https://wa.me/918968439049"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="footer-enquiry-btn">
+                Send Enquiry →
+            </a>
+
+        </div>
+
+        <!-- Quick Links -->
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <a href="#">Home Page</a>
+
+            <a href="#about">About Us</a>
+
+            <a href="#collection">Our Products</a>
+
+            <a href="#contact">Contact Us</a>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=B+No+490+Tejli+Road+Jagadhri+Haryana+135001"
+               target="_blank"
+               rel="noopener noreferrer">
+                Find Our Location ↗
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- Copyright Section -->
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 ANUPRIYA METAL INDUSTRIES.
+            All Rights Reserved.
+        </p>
+
+        <p>Quality • Trust • Excellence</p>
+
+    </div>
+
+</footer>
+<!-- All Products Catalogue -->
+
+<div id="allProductsPage" class="all-products-page">
+
+    <div class="catalogue-header">
+
+        <button id="closeAllProducts">
+            ← Back to Home
+        </button>
+
+        <h1>ALL PRODUCTS</h1>
+
+        <p>Explore Our Complete Product Collection</p>
+
+        <div class="catalogue-line"></div>
+<div class="product-search-box">
+
+    <span class="search-icon">⌕</span>
+
+    <input type="search"
+           id="productSearch"
+           placeholder="Search for products..."
+           aria-label="Search products">
+
+</div>
+
+<p id="noProductsFound" hidden>
+    No matching products found.
+</p>
+        <span id="productCount"></span>
+
+    </div>
+
+    <div id="allProductsGrid"
+         class="all-products-grid">
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
