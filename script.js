@@ -1,27 +1,27 @@
 const slides = [
     {
-        image: "images/dinner set.jpeg",
+        image: "dinner set.jpeg",
         name: "Dinner Set"
     },
     {
-        image: "images/lota.jpeg",
+        image: "lota.jpeg",
         name: "Stainless Steel Heavy Lotta"
     },
     {
-        image: "images/praat.jpeg",
+        image: "praat.jpeg",
         name: "Stainless Steel Laser Parat"
     },
     {
-        image: "images/milkcontainer.jpeg",
+        image: "milkcontainer.jpeg",
         name: "Stainless Steel Milk Conatainer"
     },
     {
-        image: "images/babybottle.jpeg",
+        image: "babybottle.jpeg",
         name: "Stainless Steel Baby Milk Bottle"
     },
     
     {
-        image: "images/lid.jpeg",
+        image: "lid.jpeg",
         name: "Aluminium Top"
     },
     
