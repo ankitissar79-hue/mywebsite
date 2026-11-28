@@ -1568,3 +1568,327 @@ html {
     }
 
 }
+/* Clickable Phone Numbers */
+
+.header-phone {
+    color: inherit;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.header-phone:hover {
+    color: #d4af37;
+}
+
+
+/* Social Media Links */
+
+.header-social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 18px 0;
+}
+
+.header-social-links a {
+    padding: 9px 22px;
+    border-radius: 25px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.instagram-link {
+    background: linear-gradient(
+        135deg,
+        #833ab4,
+        #fd1d1d,
+        #fcb045
+    );
+}
+
+.facebook-link {
+    background: #1877f2;
+}
+
+.header-social-links a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px #00000040;
+}
+
+
+/* Continuous Moving Announcement */
+
+.price-announcement {
+    width: 100%;
+    overflow: hidden;
+    background: linear-gradient(
+        90deg,
+        #c99a32,
+        #f5d77b,
+        #c99a32
+    );
+    padding: 13px 0;
+}
+
+.announcement-track {
+    display: flex;
+    width: max-content;
+    animation: announcementScroll 30s linear infinite;
+}
+
+.announcement-track a {
+    flex-shrink: 0;
+    white-space: nowrap;
+    padding-right: 80px;
+    color: #101b30;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+}
+
+@keyframes announcementScroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.price-announcement:hover .announcement-track,
+.price-announcement:focus-within .announcement-track {
+    animation-play-state: paused;
+}
+
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    .header-social-links a {
+        font-size: 12px;
+        padding: 8px 18px;
+    }
+
+    .announcement-track a {
+        font-size: 13px;
+    }
+}
+
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .announcement-track {
+        animation: none;
+        width: 100%;
+    }
+
+    .announcement-track a {
+        white-space: normal;
+        padding: 0 15px;
+    }
+
+    .announcement-track a[aria-hidden="true"] {
+        display: none;
+    }
+}
+/* Clickable Phone Numbers */
+
+.header-phone {
+    color: inherit;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.header-phone:hover {
+    color: #d4af37;
+}
+
+
+/* Social Media Links */
+
+.header-social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 18px 0;
+}
+
+.header-social-links a {
+    padding: 9px 22px;
+    border-radius: 25px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.instagram-link {
+    background: linear-gradient(
+        135deg,
+        #833ab4,
+        #fd1d1d,
+        #fcb045
+    );
+}
+
+.facebook-link {
+    background: #1877f2;
+}
+
+.header-social-links a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px #00000040;
+}
+
+
+/* Continuous Moving Announcement */
+
+.price-announcement {
+    width: 100%;
+    overflow: hidden;
+    background: linear-gradient(
+        90deg,
+        #c99a32,
+        #f5d77b,
+        #c99a32
+    );
+    padding: 13px 0;
+}
+
+.announcement-track {
+    display: flex;
+    width: max-content;
+    animation: announcementScroll 30s linear infinite;
+}
+
+.announcement-track a {
+    flex-shrink: 0;
+    white-space: nowrap;
+    padding-right: 80px;
+    color: #101b30;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+}
+
+@keyframes announcementScroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.price-announcement:hover .announcement-track,
+.price-announcement:focus-within .announcement-track {
+    animation-play-state: paused;
+}
+
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    .header-social-links a {
+        font-size: 12px;
+        padding: 8px 18px;
+    }
+
+    .announcement-track a {
+        font-size: 13px;
+    }
+}
+
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .announcement-track {
+        animation: none;
+        width: 100%;
+    }
+
+    .announcement-track a {
+        white-space: normal;
+        padding: 0 15px;
+    }
+
+    .announcement-track a[aria-hidden="true"] {
+        display: none;
+    }
+}
+/* Footer Contact Numbers */
+
+.footer-phone {
+    color: inherit;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-phone:hover {
+    color: #d4af37;
+}
+
+
+/* Footer Social Media Buttons */
+
+.footer-social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 18px;
+    margin-bottom: 18px;
+}
+
+.footer-social-links a {
+    color: #e4bd50;
+    border: 1px solid #d4af37;
+    padding: 9px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.footer-social-links a:hover {
+    background: #d4af37;
+    color: #101b30;
+    transform: translateY(-2px);
+}
+/* Footer Visiting Card */
+
+.footer-visiting-card {
+    margin-top: 25px;
+    width: 100%;
+    max-width: 450px;
+}
+
+.footer-visiting-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 2px solid #d4af37;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease;
+}
+
+.footer-visiting-card img:hover {
+    transform: scale(1.03);
+}
