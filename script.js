@@ -958,3 +958,39 @@ document.getElementById("exploreAllProducts")
         document.getElementById("closeAllProducts").focus();
 
     });
+// Send Enquiry buttons for Our Collection
+
+document.querySelectorAll(".collection-item").forEach(item => {
+    const name = item.querySelector("h3");
+    if (!name) return;
+
+    const info = document.createElement("div");
+    info.className = "collection-enquiry-info";
+
+    name.before(info);
+    info.appendChild(name);
+
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "collection-enquiry-btn";
+    button.textContent = "Send Enquiry →";
+
+    button.addEventListener("keydown", event => {
+        event.stopPropagation();
+    });
+
+    button.addEventListener("click", event => {
+        event.stopPropagation();
+
+        const message = `Hello, I am interested in ${name.textContent.trim()}. Please share the price and wholesale details.`;
+
+        window.open(
+            "https://wa.me/918968439049?text=" +
+            encodeURIComponent(message),
+            "_blank",
+            "noopener,noreferrer"
+        );
+    });
+
+    info.appendChild(button);
+});
