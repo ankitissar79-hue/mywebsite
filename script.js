@@ -858,7 +858,7 @@ document.getElementById("homeSearchForm")
         "Capacity: 600 ml"
     ],
 
-    "Copper Curve Design Bottle": [
+    "Copper Curve Bottle": [
         "Material: Stainless Steel / Copper",
         "Capacity: 1 Litre",
         "Design: Curve Design",
