@@ -1898,3 +1898,12 @@ html {
     color: #f5d77b;
     transform: translateY(-4px);
 }
+.visiting-card {
+    width: 350px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 20px;
+    border-radius: 10px;
+    object-fit: contain;
+}
