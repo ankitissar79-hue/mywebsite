@@ -1,31 +1,10 @@
 const slides = [
-    {
-        image: "dinner set.jpeg",
-        name: "Dinner Set"
-    },
-    {
-        image: "lota.jpeg",
-        name: "Stainless Steel Heavy Lotta"
-    },
-    {
-        image: "praat.jpeg",
-        name: "Stainless Steel Laser Parat"
-    },
-    {
-        image: "milkcontainer.jpeg",
-        name: "Stainless Steel Milk Conatainer"
-    },
-    {
-        image: "babybottle.jpeg",
-        name: "Stainless Steel Baby Milk Bottle"
-    },
-    
-    {
-        image: "lid.jpeg",
-        name: "Aluminium Top"
-    },
-    
-];
+   const slides = Array.from(
+    document.querySelectorAll(".collection-item")
+).map(item => ({
+    image: item.querySelector("img").src,
+    name: item.querySelector("h3").textContent.trim()
+}));
 
 let currentSlide = 0;
 
