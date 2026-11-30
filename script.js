@@ -295,7 +295,7 @@ function setQuantity(quantity) {
 function getLatestPrice() {
 
     const message =
-        `Hello Anupriya Metal Industries,
+        `Hello anupriye metal industry,
 
 I am interested in ${selectedProduct.name}.
 
@@ -339,7 +339,7 @@ function submitEnquiry(event) {
     const message =
         `NEW PRODUCT ENQUIRY
 
-Anupriya Metal Industries
+anupriye metal industry
 
 Product: ${selectedProduct.name}
 Required Quantity: ${quantity} ${unit}
@@ -824,5 +824,144 @@ document.getElementById("homeSearchForm")
             .value = searchValue;
 
         filterCatalogueProducts();
+
+    });
+    Object.assign(collectionDescriptions, {
+
+    "Milk Can": [
+        "Main Material: Stainless Steel",
+        "Material Grade: 304",
+        "Capacity: 5 Litres to 50 Litres",
+        "Product Type: Milk Can"
+    ],
+
+    "Stainless Steel Mathaar Glass": [
+        "Main Material: Stainless Steel",
+        "Weight: 120 Grams",
+        "Capacity: 300 ml",
+        "Design: Mathaar (Hammered)",
+        "Quality: Premium"
+    ],
+
+    "Stainless Steel Water Jug": [
+        "Main Material: Stainless Steel",
+        "Weight: 400 Grams",
+        "Surface Finish: Premium Polish",
+        "Design: Laser Print"
+    ],
+
+    "Stainless Steel Mug": [
+        "Main Material: Stainless Steel",
+        "Product Type: Army Mug",
+        "Construction: Double Wall",
+        "Weight: 360 Grams",
+        "Capacity: 600 ml"
+    ],
+
+    "Copper Curve Design Bottle": [
+        "Material: Stainless Steel / Copper",
+        "Capacity: 1 Litre",
+        "Design: Curve Design",
+        "Color: Jordan Color"
+    ],
+
+    "Stainless Steel Storage Container": [
+        "Main Material: Stainless Steel",
+        "Available Sizes: 7, 8 and 9 Inches",
+        "Weight: 600 Grams",
+        "Product Type: Storage Dibba"
+    ],
+
+    "Stainless Steel See Through Masala Dibba": [
+        "Main Material: Stainless Steel",
+        "Available Size Numbers: 11, 12 and 13",
+        "Set Weight: 2 Kg",
+        "Lid Type: See Through",
+        "Surface Finish: Premium Polish"
+    ],
+
+    "Stainless Steel Balti With Lid": [
+        "Main Material: Stainless Steel",
+        "Available Size Numbers: 0 to 4",
+        "Available Capacities: 3, 5, 7/8, 9/10 and 13/14 Litres",
+        "Design: Deep Line Design",
+        "Handle: Yes",
+        "Lid: Included",
+        "Size 0 Weight With Lid: 622 Grams",
+        "Size 1 Weight With Lid: 820 Grams",
+        "Size 2 Weight With Lid: 1015 Grams",
+        "Size 3 Weight With Lid: 1164 Grams"
+    ]
+
+});
+// Additional Products for Left Slider
+
+slides.push(
+
+    {
+        image: "baltiled.jpeg",
+        name: "Stainless Steel Balti With Lid"
+    },
+
+    {
+        image: "cup.jpeg",
+        name: "Stainless Steel Mathaar Glass"
+    },
+
+    {
+        image: "dibba.jpeg",
+        name: "Stainless Steel Storage Container"
+    },
+
+    {
+        image: "jug.jpeg",
+        name: "Stainless Steel Water Jug"
+    },
+
+    {
+        image: "jug2.jpeg",
+        name: "Stainless Steel Designer Jug"
+    },
+
+    {
+        image: "lid.jpeg",
+        name: "Stainless Steel See Through Masala Dibba"
+    },
+
+    {
+        image: "Milkcan.jpeg",
+        name: "304 Grade Stainless Steel Milk Can"
+    },
+
+    {
+        image: "mug.jpeg",
+        name: "Stainless Steel Army Mug"
+    },
+
+    {
+        image: "plate.jpeg",
+        name: "Stainless Steel Plate"
+    },
+
+    {
+        image: "thaal.jpeg",
+        name: "Stainless Steel Thali"
+    }
+
+);
+/* Explore All Products Button */
+
+// Explore All Products Button
+
+document.getElementById("exploreAllProducts")
+    .addEventListener("click", function () {
+
+        productSearchInput.value = "";
+
+        displayAllProducts();
+
+        filterCatalogueProducts();
+
+        document.getElementById("closeAllProducts").focus();
 
     });

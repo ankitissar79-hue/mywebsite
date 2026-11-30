@@ -1871,24 +1871,30 @@ html {
     color: #101b30;
     transform: translateY(-2px);
 }
-/* Footer Visiting Card */
+/* Explore All Products Button */
 
-.footer-visiting-card {
-    margin-top: 25px;
-    width: 100%;
-    max-width: 450px;
+.explore-products-section {
+    display: flex;
+    justify-content: center;
+    padding: 35px 20px 50px;
 }
 
-.footer-visiting-card img {
-    display: block;
-    width: 100%;
-    height: auto;
+.explore-products-btn {
+    background: linear-gradient(135deg, #f5d77b, #c99a32);
+    color: #101b30;
     border: 2px solid #d4af37;
-    border-radius: 12px;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
-    transition: transform 0.3s ease;
+    padding: 16px 35px;
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 6px 20px #00000020;
+    transition: 0.3s ease;
 }
 
-.footer-visiting-card img:hover {
-    transform: scale(1.03);
+.explore-products-btn:hover {
+    background: #101b30;
+    color: #f5d77b;
+    transform: translateY(-4px);
 }
