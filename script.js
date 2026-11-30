@@ -1,5 +1,4 @@
-const slides = [
-   const slides = Array.from(
+const slides = Array.from(
     document.querySelectorAll(".collection-item")
 ).map(item => ({
     image: item.querySelector("img").src,
