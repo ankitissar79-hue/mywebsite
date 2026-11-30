@@ -1907,3 +1907,15 @@ html {
     border-radius: 10px;
     object-fit: contain;
 }
+.footer-visiting-card {
+    width: 100%;
+    max-width: 350px;
+    margin-top: 20px;
+}
+
+.footer-visiting-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
