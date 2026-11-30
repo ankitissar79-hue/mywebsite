@@ -1919,3 +1919,29 @@ html {
     display: block;
     border-radius: 10px;
 }
+/* Our Collection Enquiry Buttons */
+
+.collection-item .collection-enquiry-info {
+    min-width: 0;
+    flex: 1;
+}
+
+.collection-item .collection-enquiry-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 12px;
+    max-width: 100%;
+    background: linear-gradient(135deg, #f5d77b, #c99a32);
+    color: #071426;
+    border: none;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.collection-item .collection-enquiry-btn:hover {
+    background: #071426;
+    color: #ffffff;
+}
