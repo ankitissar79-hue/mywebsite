@@ -870,7 +870,22 @@ document.getElementById("homeSearchForm")
         "Size 1 Weight With Lid: 820 Grams",
         "Size 2 Weight With Lid: 1015 Grams",
         "Size 3 Weight With Lid: 1164 Grams"
-    ]
+    ],
+    "Stainless Steel Thali": [
+    "Main Material: Stainless Steel",
+    "Product Type: Partition Plate",
+    "Design: 5-in-1 Partition",
+    "Compartment Shape: Square Bowl",
+    "Weight: 450 Grams",
+    "Surface Finish: Mirror Polish"
+],
+   "Stainless Steel Designer Jug": [
+    "Main Material: Stainless Steel",
+    "Product Type: Water Jug",
+    "Weight: 400 Grams",
+    "Surface Finish: Premium Polish",
+    "Design: Laser Print"
+],
 
 });
 // Additional Products for Left Slider
