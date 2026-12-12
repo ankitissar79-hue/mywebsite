@@ -2069,3 +2069,74 @@ html {
         padding: 15px;
     }
 }
+/* Google Customer Reviews Section */
+
+.google-review {
+    background: #f8f9fa;
+    text-align: center;
+    padding: 40px 20px;
+    margin: 30px 15px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.google-review h2 {
+    font-size: 28px;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.review-stars {
+    color: #fbbc04;
+    font-size: 36px;
+    letter-spacing: 6px;
+    margin-bottom: 15px;
+}
+
+.google-review p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+.review-btn {
+    display: inline-block;
+    background: #4285f4;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s ease;
+}
+
+.review-btn:hover {
+    background: #3367d6;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+    .google-review {
+        padding: 30px 15px;
+    }
+
+    .google-review h2 {
+        font-size: 24px;
+    }
+
+    .review-stars {
+        font-size: 30px;
+    }
+
+    .review-btn {
+        padding: 12px 22px;
+    }
+}
